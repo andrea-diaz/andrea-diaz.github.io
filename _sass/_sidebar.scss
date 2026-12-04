@@ -76,9 +76,9 @@
 .author__avatar {
   display: table-cell;
   vertical-align: top;
-  width: 110px;
+  width: 100px;
   height: 100px;
-  overflow: hidden;
+ // overflow: hidden;
 
   @include breakpoint($large) {
     display: block;
@@ -87,13 +87,15 @@
   }
 
   img {
-    width: 110%;
-    height: 100%;
-    //max-width: 150px;
+    width: 100px;
+    height: 100px;
+    max-width: none;
     object-fit: cover;
     border-radius: 50%;
 
     @include breakpoint($large) {
+      padding: 150px;
+      border: 150px;
       padding: 3px;
       border: 3px solid #37a7ab;
     }
